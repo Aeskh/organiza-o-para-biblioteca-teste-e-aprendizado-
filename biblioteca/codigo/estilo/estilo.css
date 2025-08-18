@@ -4,7 +4,7 @@ body::before {
     position: fixed;
     top: 0; left: 0; right: 0; bottom: 0;
     z-index: -1;
-    background: linear-gradient(rgba(255, 118, 118, 0.363), rgba(85, 0, 0, 0.911)), url('/biblioteca/codigo/estilo/imagens/fundoVermelho.png');
+    background: linear-gradient(rgba(255, 236, 236, 0.598), rgba(255, 0, 0, 0.52)), url('imagens/livros7.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;;
@@ -50,7 +50,7 @@ header section div {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-left: 300px;
+    margin-left: 500px;
     gap: 6px;
     margin-top: 0px;
 }
@@ -67,14 +67,14 @@ header section div {
     cursor: pointer;
 }   
 
-/*catalogo*/
+/*catalogo*/    
 
 .catalogo {      
     display: flex;
     justify-content: center;
     gap: 0px;   
     padding: 10px;
-    margin:67px auto; /* 120px do topo, centralizado, 40px embaixo */
+    margin: 48px auto; /* 120px do topo, centralizado, 40px embaixo */
     max-width: 1524px;  
     border-radius: 20px;
     border: 3px solid #ffffff85;
@@ -115,11 +115,35 @@ header section div {
 }
 .produto p {
     font-family: Arial;
-    background-color: #14af0044;
+    background-color: #ff000044;
     font-size: 0.95rem;
     color: #000000;
 }
 .produto:hover {
-    background-color: #ffbebe;
+    background-color: #ffe2e2;
     box-shadow: 2px 20px 2px rgba(122,63,155,0.15);
+}
+footer {
+    background-color: #ff23237c;
+    color: #ffffffa4;
+    text-align: left;
+    padding: 0px 0px;
+    position: bottom;
+    bottom: 100px;
+    width: 100%;
+    border-radius: 10px;
+    
+}
+.dagoberto-footer {
+    justify-content: center;
+    position: center;
+    text-align: center;
+    padding: 0.1px 0;
+    font-size: 0.8rem;
+    color: #ffffffb7;
+    font-weight: bold;
+    margin-top: 5px; /* espaço entre o h1 e o subtítulo */
+}
+.dagoberto-footer p{ 
+    font-size: 1rem;
 }
