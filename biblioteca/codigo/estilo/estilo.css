@@ -1,0 +1,125 @@
+body::before {
+    font-family: Arial, Helvetica, sans-serif;
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: -1;
+    background: linear-gradient(rgba(255, 118, 118, 0.363), rgba(85, 0, 0, 0.911)), url('/biblioteca/codigo/estilo/imagens/fundoVermelho.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;;
+    opacity: 0.90;      /* Deixa a imagem mais suave */
+}
+header section div {
+    padding: 10px 10px 10px 10px;  
+}
+/* aqui e a parte do campo para pesquisa do usuario */
+.campo-pesquisa {
+    width: 100%;           /* Ocupa toda a largura da div */
+    max-width: 800px;      /* Limite máximo, ajuste conforme preferir */
+    box-sizing: border-box;/* Garante que padding e borda não aumentem a largura */
+    padding: 10px 10px;
+    border-radius: 150px;
+    border: 2.4px solid #ffffff;
+    background-color: #ffffffa1;
+    font-size: 1.3rem;  
+
+}
+.campo-genero {
+    padding: 10px 20px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    border: 3px solid #ffffff;
+    background-color:#ffffff;
+    color: #ff0000;
+    width: px;
+    font-size: 1rem;    
+}
+.botaoSeleçãoGenero {   
+    background-color: #ffffff;
+}
+.grupo-botoes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.grupo-botoes2 {
+    font: arinal;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 300px;
+    gap: 6px;
+    margin-top: 0px;
+}
+.button-pesquisa {
+    padding: 10px 20px;
+    text-align: center;
+    justify-content: center;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    background: #ffffff;
+    border: 3.9px solid #ffffff;
+    color: #c93636;
+    font-size: 1rem;
+    cursor: pointer;
+}   
+
+/*catalogo*/
+
+.catalogo {      
+    display: flex;
+    justify-content: center;
+    gap: 0px;   
+    padding: 10px;
+    margin:67px auto; /* 120px do topo, centralizado, 40px embaixo */
+    max-width: 1524px;  
+    border-radius: 20px;
+    border: 3px solid #ffffff85;
+}
+.linha {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;  
+    gap:10px;
+}
+
+.produto {
+    flex: 10 1 180px; /* Permite que cada produto ocupe pelo menos 180px */
+    max-width: 180px;
+    background: #ffffffa2;
+    border-radius: 12px;
+    box-shadow: 2px 20px 20px rgba(0, 0, 0, 0.24);
+    padding: 30px;
+    width: 180px;
+    text-align: center;
+    transition: box-shadow 0.2s;
+    cursor: pointer;
+}
+.produto img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.produto h3 {
+    font-family: 'arial', sans-serif;
+    margin: 12px 0 20px 0;
+    font-size: 1.1rem;  
+    color: #ff0000;
+}
+.produto p {
+    font-family: Arial;
+    background-color: #14af0044;
+    font-size: 0.95rem;
+    color: #000000;
+}
+.produto:hover {
+    background-color: #ffbebe;
+    box-shadow: 2px 20px 2px rgba(122,63,155,0.15);
+}
